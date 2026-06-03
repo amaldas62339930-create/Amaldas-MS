@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amal Das MS | Portfolio</title>
+
+<style>
+:root{
+    --primary:#0f172a;
+    --secondary:#2563eb;
+    --accent:#38bdf8;
+    --light:#f8fafc;
+    --dark:#1e293b;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--light);
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.profile-img{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+    margin-bottom:20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:white;
+    color:var(--secondary);
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.section{
+    margin-bottom:50px;
+}
+
+.section h2{
+    color:var(--secondary);
+    margin-bottom:20px;
+    border-left:5px solid var(--accent);
+    padding-left:10px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.skill{
+    background:var(--secondary);
+    color:white;
+    padding:10px 18px;
+    border-radius:25px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.stat-box{
+    background:white;
+    text-align:center;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.stat-box h3{
+    color:var(--secondary);
+    font-size:2rem;
+}
+
+footer{
+    background:var(--primary);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+#quote{
+    font-style:italic;
+    color:#555;
+    margin-top:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<!-- Replace with your photo -->
+<img src="profile.jpg" alt="Amal Das" class="profile-img">
+
+<h1>Amal Das MS</h1>
+<p>Assistant Robotics Technician | EEE Diploma Student | Aspiring Entrepreneur</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+</header>
+
+<div class="container">
+
+<section class="section">
+<h2>About Me</h2>
+<div class="card">
+<p>
+Hello! I'm <b>Amal Das MS</b>, a 20-year-old student from Ponnani, Malappuram, Kerala.
+I completed my Higher Secondary Education (+2 Commerce) from AV HSS School, Ponnani.
+I am currently pursuing a Diploma in Electrical & Electronics Engineering and have completed
+Assistant Robotics Technician training along with an ICSR certification.
+</p>
+
+<p id="quote"></p>
+</div>
+</section>
+
+<section class="section">
+<h2>Education & Certifications</h2>
+<div class="card">
+<ul>
+<li>Diploma in Electrical & Electronics Engineering (Pursuing)</li>
+<li>Assistant Robotics Technician Certification</li>
+<li>ICSR Certificate Holder</li>
+<li>+2 Commerce – AV HSS School, Ponnani</li>
+</ul>
+</div>
+</section>
+
+<section class="section">
+<h2>Technical Skills</h2>
+
+<div class="skills">
+<div class="skill">Robotics</div>
+<div class="skill">Automation</div>
+<div class="skill">Electrical Circuits</div>
+<div class="skill">Electronics</div>
+<div class="skill">Troubleshooting</div>
+<div class="skill">Model Making</div>
+<div class="skill">Communication</div>
+<div class="skill">Teamwork</div>
+</div>
+
+</section>
+
+<section class="section">
+<h2>Projects & Interests</h2>
+
+<div class="grid">
+
+<div class="project">
+<h3>🤖 Robotics</h3>
+<p>Interested in robotics systems, automation, and emerging technologies.</p>
+</div>
+
+<div class="project">
+<h3>🚗 Miniature Vehicle Models</h3>
+<p>Designing and building miniature vehicle models and engineering prototypes.</p>
+</div>
+
+<div class="project">
+<h3>⚡ Electrical Engineering</h3>
+<p>Passionate about electrical systems, electronics, and practical engineering projects.</p>
+</div>
+
+<div class="project">
+<h3>💡 Entrepreneurship</h3>
+<p>Aspiring entrepreneur with a vision to create innovative products and businesses.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+<h2>Hobbies</h2>
+
+<div class="skills">
+<div class="skill">Football</div>
+<div class="skill">Travelling</div>
+<div class="skill">Food Exploration</div>
+<div class="skill">Model Making</div>
+<div class="skill">Technology</div>
+</div>
+
+</section>
+
+<section class="section">
+<h2>Instagram Presence</h2>
+
+<div class="stats">
+
+<div class="stat-box">
+<h3>2.3K+</h3>
+<p>Followers</p>
+</div>
+
+<div class="stat-box">
+<h3>690+</h3>
+<p>Following</p>
+</div>
+
+<div class="stat-box">
+<h3>2.1K+</h3>
+<p>Profile Views (30 Days)</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="contact">
+<h2>Contact Information</h2>
+
+<div class="card">
+<p><strong>Name:</strong> Amal Das MS</p>
+<p><strong>Email:</strong> amaldas62339930@gmail.com</p>
+<p><strong>Phone:</strong> +91 9188622847</p>
+<p><strong>Location:</strong> Ponnani, Malappuram, Kerala, India</p>
+<p><strong>Instagram:</strong> @a.amalllll</p>
+</div>
+
+</section>
+
+</div>
+
+<footer>
+© 2026 Amal Das MS | Portfolio Website
+</footer>
+
+<script>
+
+const quotes = [
+"Building my future through engineering, innovation, and entrepreneurship.",
+"Turning ideas into reality through technology and creativity.",
+"Learning, building, and growing every day."
+];
+
+document.getElementById("quote").innerHTML =
+quotes[Math.floor(Math.random() * quotes.length)];
+
+</script>
+
+</body>
+  </html>
